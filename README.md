@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/domovoy-tweaker"><img src="banner.png" width="100%" alt="domovoy-tweaker — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/domovoy-tweaker@main/repo-muse.svg" width="100%" alt="Муза domovoy-tweaker: мастерская ВЕРСТАК, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -14,13 +8,25 @@
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы domovoy-tweaker в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы domovoy-tweaker №28 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 247 | 23 | 238 | 2026-11-30 | 21 |
+| 247 | 26 | 239 | 2026-11-30 | 21 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# domovoy-tweaker
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/domovoy-tweaker"><img src="banner.png" width="100%" alt="domovoy-tweaker — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # domovoy-tweaker
 
