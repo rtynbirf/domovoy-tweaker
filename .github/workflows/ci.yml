@@ -469,7 +469,12 @@ jobs:
             }
             git add ci-failure-report.md
             git commit -m ("ci: failure report for run {0} ({1})" -f $env:GITHUB_RUN_NUMBER, $env:GITHUB_SHA.Substring(0, 7))
-            git push --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git ci-report:ci-report
+            # SAFE PUBLICATION (2026-12-09): force-push убран. Сначала интегрируем чужие отчёты,
+            # потом публикуем. История ветки ci-report только растёт; отчёты больше не теряются
+            # (force затирал чужие коммиты — та самая болезнь, что губила отчёты прогонов 48-49).
+            git fetch https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git ci-report
+            git merge -X ours FETCH_HEAD -m ("ci: integrate remote ci-report (run {0})" -f $env:GITHUB_RUN_NUMBER)
+            git push https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git ci-report:ci-report
             Write-Host 'Failure report pushed to refs/heads/ci-report.'
           }
           catch {
