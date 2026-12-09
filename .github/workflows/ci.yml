@@ -469,7 +469,11 @@ jobs:
             }
             git add ci-failure-report.md
             git commit -m ("ci: failure report for run {0} ({1})" -f $env:GITHUB_RUN_NUMBER, $env:GITHUB_SHA.Substring(0, 7))
-            git push --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git ci-report:ci-report
+            # append-only публикация (аудит force-push 2026-12-09, инварант корпуса: история не переписывается):
+            # 1) уникальная ветка на прогон — отчёт не теряется никогда; 2) указатель ci-report двигается
+            # только fast-forward: при гонке push отклонится сам — это сторож, force не нужен.
+            git push https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git ("HEAD:refs/heads/ci-report/run-" + $env:GITHUB_RUN_ID + "-" + $env:GITHUB_RUN_ATTEMPT)
+            git push https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git ci-report:ci-report
             Write-Host 'Failure report pushed to refs/heads/ci-report.'
           }
           catch {
